@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turbo-the-tech-dev — Master Pages Index</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', -apple-system, sans-serif;
+            background: #0d1117;
+            color: #c9d1d9;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #161b22 0%, #1a2332 100%);
+            border-bottom: 1px solid #30363d;
+            padding: 2rem;
+            text-align: center;
+        }
+        header h1 {
+            color: #58a6ff;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        header p {
+            color: #8b949e;
+            font-size: 1.1rem;
+        }
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+        }
+        .stat {
+            text-align: center;
+        }
+        .stat-num {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #58a6ff;
+        }
+        .stat-label {
+            font-size: 0.85rem;
+            color: #8b949e;
+        }
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .section {
+            margin-bottom: 2rem;
+        }
+        .section h2 {
+            color: #f0f6fc;
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #21262d;
+        }
+        .section h2 span {
+            color: #8b949e;
+            font-size: 0.9rem;
+            font-weight: normal;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1rem;
+        }
+        .card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 1.2rem;
+            transition: border-color 0.2s;
+        }
+        .card:hover {
+            border-color: #58a6ff;
+        }
+        .card h3 {
+            margin-bottom: 0.3rem;
+        }
+        .card h3 a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+        .card h3 a:hover {
+            text-decoration: underline;
+        }
+        .card p {
+            color: #8b949e;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+        .tag {
+            display: inline-block;
+            background: #1f6feb22;
+            color: #58a6ff;
+            font-size: 0.75rem;
+            padding: 2px 8px;
+            border-radius: 12px;
+            margin-right: 4px;
+            margin-top: 4px;
+        }
+        .tag.red { background: #f8514922; color: #f85149; }
+        .tag.green { background: #3fb95022; color: #3fb950; }
+        .tag.yellow { background: #d29a2822; color: #d29922; }
+        .tag.purple { background: #8957e522; color: #8957e5; }
+        .guides-list {
+            columns: 2;
+            column-gap: 1rem;
+        }
+        .guides-list a {
+            display: block;
+            color: #58a6ff;
+            text-decoration: none;
+            padding: 0.4rem 0;
+            font-size: 0.95rem;
+        }
+        .guides-list a:hover { text-decoration: underline; }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 0.8rem;
+        }
+        .team-card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 1rem;
+            text-align: center;
+        }
+        .team-card .emoji { font-size: 1.5rem; }
+        .team-card h4 { color: #f0f6fc; margin: 0.3rem 0; }
+        .team-card p { color: #8b949e; font-size: 0.8rem; }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #484f58;
+            border-top: 1px solid #21262d;
+            margin-top: 3rem;
+        }
+        footer a { color: #58a6ff; text-decoration: none; }
+        @media (max-width: 600px) {
+            .guides-list { columns: 1; }
+            .stats { gap: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Turbo-the-tech-dev</h1>
+        <p>Electrical Engineering | AI/ML | Security | Education</p>
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-num">171</div>
+                <div class="stat-label">Repositories</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">1,300</div>
+                <div class="stat-label">Army Strong</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">19</div>
+                <div class="stat-label">Days Active</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">27</div>
+                <div class="stat-label">Guides</div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Featured Projects -->
+        <div class="section">
+            <h2>Featured Projects</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev/Electrician">Electrician</a></h3>
+                    <p>React Native + Expo electrical calculator app. 8 calculators: Ohm's Law, Voltage Drop, Conduit Fill, and more.</p>
+                    <span class="tag">React Native</span>
+                    <span class="tag">Expo SDK 54</span>
+                    <span class="tag green">Active</span>
+                </div>
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev/sovereign-circuit-academy">Sovereign Circuit Academy</a></h3>
+                    <p>NEC 2026 training system. Flutter app + Python compliance tools. Load auditor, conduit bending, Manual J.</p>
+                    <span class="tag purple">Flutter</span>
+                    <span class="tag">Python</span>
+                    <span class="tag green">Active</span>
+                </div>
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev/DEATHSTAR">DEATHSTAR</a></h3>
+                    <p>Star Wars themed Bash CLI tool suite. Galaxy-class terminal operations.</p>
+                    <span class="tag yellow">Bash</span>
+                    <span class="tag">CLI</span>
+                </div>
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev/Todolite">Todolite</a></h3>
+                    <p>Clean vanilla JavaScript to-do app. No frameworks, no dependencies.</p>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">HTML/CSS</span>
+                </div>
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev/SANDBOX">SANDBOX</a></h3>
+                    <p>Kylo Ewok — Enterprise Workflow System for Claude Code Headless Mode.</p>
+                    <span class="tag red">Automation</span>
+                    <span class="tag">Headless</span>
+                </div>
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev/mark-it-down">Mark It Down</a></h3>
+                    <p>Central documentation hub. 27 guides, workflow docs, team rosters.</p>
+                    <span class="tag">Markdown</span>
+                    <span class="tag green">Active</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Guides -->
+        <div class="section">
+            <h2>Claude Code Guides <span>(27 files)</span></h2>
+            <div class="guides-list">
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/explain.md">Claude Code Features Explained</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-master-commands.md">Master Commands Reference</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-github-features.md">GitHub Features Guide</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-git.md">Git Integration</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-gh.md">GitHub CLI Guide</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-bash.md">Bash Integration</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-bash-scripting.md">Bash Scripting</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-python.md">Python Guide</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-ruby.md">Ruby Guide</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-html.md">HTML Guide</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-json.md">JSON Guide</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-headless-mode.md">Headless Mode</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-termux.md">Termux Setup</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-termux-proot-login.md">Termux proot Login</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-open-code.md">Open Source Guide</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-gemini-guide.md">Gemini Integration</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-qwen-guide.md">Qwen Integration</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-ideas.md">Creative Ideas</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/claude-code-guide-to-contributing.md">Contributing Guide</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/effective-claude-code-usage.md">Effective Usage</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/DEV_WORKFLOW.md">Dev Workflow</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/MASTER-INDEX.md">Master Index</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/ARMY_ROSTER.md">Army Roster</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/GROK_PROMPTS.md">Grok Prompts</a>
+                <a href="https://github.com/Turbo-the-tech-dev/mark-it-down/blob/master/CLAUDE.md">CLAUDE.md</a>
+            </div>
+        </div>
+
+        <!-- Teams -->
+        <div class="section">
+            <h2>The Army <span>(1,300 personnel)</span></h2>
+            <div class="team-grid">
+                <div class="team-card"><div class="emoji">&#x1F534;</div><h4>Red Team</h4><p>Sneaky — Offensive Security</p></div>
+                <div class="team-card"><div class="emoji">&#x1F535;</div><h4>Blue Team</h4><p>Petey — Defensive Security</p></div>
+                <div class="team-card"><div class="emoji">&#x26AA;</div><h4>White Team</h4><p>Yoda — Oversight</p></div>
+                <div class="team-card"><div class="emoji">&#x1F7E1;</div><h4>Yellow Team</h4><p>Epic — Documentation</p></div>
+                <div class="team-card"><div class="emoji">&#x1F7E2;</div><h4>Green Team</h4><p>Harley — New Dev</p></div>
+                <div class="team-card"><div class="emoji">&#x26AB;</div><h4>Grey Team</h4><p>Joker — Chaos</p></div>
+                <div class="team-card"><div class="emoji">&#x2B1B;</div><h4>Black Team</h4><p>Vader — Infrastructure</p></div>
+                <div class="team-card"><div class="emoji">&#x1F4BB;</div><h4>Dev Team</h4><p>Turbo — Core Dev</p></div>
+                <div class="team-card"><div class="emoji">&#x26A1;</div><h4>Electrician</h4><p>50 Trade Specialists</p></div>
+                <div class="team-card"><div class="emoji">&#x1F43B;</div><h4>Ewok Army</h4><p>Kylo — 1,000 Strong</p></div>
+            </div>
+        </div>
+
+        <!-- Repo Categories -->
+        <div class="section">
+            <h2>Repository Categories</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev?tab=repositories&q=electrician&type=&language=">Electrical (50+)</a></h3>
+                    <p>NEC compliance, calculators, apprentice tools, trade education</p>
+                    <span class="tag">NEC 2026</span>
+                    <span class="tag yellow">Trade</span>
+                </div>
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev?tab=repositories&q=&type=fork">AI/ML (8)</a></h3>
+                    <p>Fundamentals, prompt engineering, generative AI, human-AI collaboration</p>
+                    <span class="tag purple">Education</span>
+                </div>
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev?tab=repositories&q=math&type=&language=">Math (7)</a></h3>
+                    <p>Fundamentals, concrete math, visual math, viral problems</p>
+                    <span class="tag">Education</span>
+                </div>
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev?tab=repositories&q=awesome&type=fork">Awesome Forks (10+)</a></h3>
+                    <p>Curated lists: hacking, courses, interview questions, Python, Go</p>
+                    <span class="tag red">Reference</span>
+                </div>
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev?tab=repositories&q=&type=&language=shell">CLI Tools (14)</a></h3>
+                    <p>DEATHSTAR, yoda-master-scripts, fleet management, automation</p>
+                    <span class="tag yellow">Shell</span>
+                </div>
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev?tab=repositories&q=&type=&language=&sort=stargazers">Security (5+)</a></h3>
+                    <p>Honeypot monitor, password analyzers, personal scanner, ethical arch</p>
+                    <span class="tag red">Security</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="section">
+            <h2>Quick Links</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev">GitHub Profile</a></h3>
+                    <p>@Turbo-the-tech-dev — 171 repos, 6 followers</p>
+                </div>
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev/grok-tasks">Grok Tasks</a></h3>
+                    <p>10 strategic prompts for Grok asset generation</p>
+                </div>
+                <div class="card">
+                    <h3><a href="https://github.com/Turbo-the-tech-dev/backup-delete">Backup & Delete</a></h3>
+                    <p>Repo cleanup queue — 25 junk repos to delete</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Built with Claude Code on Termux | <a href="https://github.com/Turbo-the-tech-dev">@Turbo-the-tech-dev</a> | 2026</p>
+    </footer>
+</body>
+</html>
